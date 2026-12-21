@@ -1,5 +1,7 @@
 # vqe-useful-work
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25502678.svg)](https://doi.org/10.5281/zenodo.25502678)
+
 Reproduction code for the SusyLabs Research paper on variational quantum eigensolver (VQE) puzzles as verifiable useful-work: puzzle size, difficulty retarget and golden-ratio emission, recomputed from the paper's published constants.
 
 [![Licence: MIT (code)](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)

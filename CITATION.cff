@@ -13,6 +13,7 @@ version: "paper revised 2026-12; repository 2026-12-22"
 date-released: "2026-12-22"
 url: "https://susylabs.com/papers/vqe-useful-work-consensus"
 repository-code: "https://github.com/SusyLabs-Research/vqe-useful-work"
+doi: "10.5281/zenodo.25502678"
 license: MIT
 keywords: ["variational quantum eigensolver", "useful-work consensus", "difficulty adjustment", "emission schedule"]
 preferred-citation:
