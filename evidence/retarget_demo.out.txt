@@ -1,0 +1,18 @@
+window 144 blocks, expected window time 475200 ms
+old_difficulty  actual/expected  new_difficulty  note
+5.0             0.25             4.5             fast -> harder
+5.0             0.5              4.5             fast -> harder
+5.0             0.95             4.75            fast -> harder
+5.0             1.0              5.0             unchanged
+5.0             1.05             5.25            slow -> easier
+5.0             2.0              5.5             slow -> easier
+5.0             4.0              5.5             slow -> easier
+20.0            0.25             18.0            fast -> harder
+20.0            0.5              18.0            fast -> harder
+20.0            0.95             19.0            fast -> harder
+20.0            1.0              20.0            unchanged
+20.0            1.05             20.0            unchanged
+20.0            2.0              20.0            unchanged
+20.0            4.0              20.0            unchanged
+v4 initial target top byte 0x07: pass probability 1/32 = 0.03125, expected nonces per block 32.0
+maxrss_kb=11520

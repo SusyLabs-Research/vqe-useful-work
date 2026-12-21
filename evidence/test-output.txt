@@ -1,0 +1,22 @@
+test_c3_higher_difficulty_is_more_generous (test_paper_claims.AdmissionAndRetarget.test_c3_higher_difficulty_is_more_generous) ... ok
+test_c4_clamp_plus_minus_ten_percent (test_paper_claims.AdmissionAndRetarget.test_c4_clamp_plus_minus_ten_percent) ... ok
+test_c4_meaningful_max_guard (test_paper_claims.AdmissionAndRetarget.test_c4_meaningful_max_guard) ... ok
+test_c4_slow_blocks_raise_difficulty_fast_blocks_lower_it (test_paper_claims.AdmissionAndRetarget.test_c4_slow_blocks_raise_difficulty_fast_blocks_lower_it) ... ok
+test_c5_v4_empirical_pass_rate (test_paper_claims.AdmissionAndRetarget.test_c5_v4_empirical_pass_rate) ... ok
+test_c5_v4_initial_target_passes_one_in_32 (test_paper_claims.AdmissionAndRetarget.test_c5_v4_initial_target_passes_one_in_32) ... ok
+test_c1_parameter_counts (test_paper_claims.AnsatzAndSimulator.test_c1_parameter_counts) ... ok
+test_c2_eight_qubits_is_256_amplitudes_a_few_kilobytes (test_paper_claims.AnsatzAndSimulator.test_c2_eight_qubits_is_256_amplitudes_a_few_kilobytes) ... ok
+test_c2_identity_terms_excluded (test_paper_claims.AnsatzAndSimulator.test_c2_identity_terms_excluded) ... ok
+test_c2_statevector_energy_matches_dense_and_respects_variational_bound (test_paper_claims.AnsatzAndSimulator.test_c2_statevector_energy_matches_dense_and_respects_variational_bound) ... ok
+test_c10_golden_series_sum_and_supply (test_paper_claims.Emission.test_c10_golden_series_sum_and_supply) ... ok
+test_c6_halving_interval_is_about_1_618_years (test_paper_claims.Emission.test_c6_halving_interval_is_about_1_618_years) ... ok
+test_c6_initial_reward_and_golden_ratio_decay (test_paper_claims.Emission.test_c6_initial_reward_and_golden_ratio_decay) ... ok
+test_c6_premine_is_about_one_percent_of_cap (test_paper_claims.Emission.test_c6_premine_is_about_one_percent_of_cap) ... ok
+test_c7_tail_floor_holds (test_paper_claims.Emission.test_c7_tail_floor_holds) ... ok
+test_c8_half_of_fees_burned (test_paper_claims.Emission.test_c8_half_of_fees_burned) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.139s
+
+OK
+exit=0

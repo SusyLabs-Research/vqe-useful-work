@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper."
+title: "Variational Quantum Eigensolver Puzzles as Verifiable Useful-Work: Classical Simulability, Difficulty Dynamics, and a Golden-Ratio Emission Schedule"
+type: software
+authors:
+  - family-names: Brown
+    given-names: Ash
+    affiliation: "SusyLabs Research"
+contact:
+  - name: "SusyLabs Research"
+    email: research@susylabs.com
+version: "paper revised 2026-12; repository 2026-12-22"
+date-released: "2026-12-22"
+url: "https://susylabs.com/papers/vqe-useful-work-consensus"
+repository-code: "https://github.com/SusyLabs-Research/vqe-useful-work"
+license: MIT
+keywords: ["variational quantum eigensolver", "useful-work consensus", "difficulty adjustment", "emission schedule"]
+preferred-citation:
+  type: article
+  title: "Variational Quantum Eigensolver Puzzles as Verifiable Useful-Work: Classical Simulability, Difficulty Dynamics, and a Golden-Ratio Emission Schedule"
+  authors:
+    - family-names: Brown
+      given-names: Ash
+      affiliation: "SusyLabs Research"
+  year: 2026
+  status: preprint
+  url: "https://susylabs.com/papers/vqe-useful-work-consensus"
